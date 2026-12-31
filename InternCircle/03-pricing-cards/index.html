@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choose your plan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Choose your plan</h1></header>
+<main>
+<div class="row billing"><span>Monthly</span><label><input id="billing" type="checkbox" role="switch" aria-label="Yearly billing"> Yearly (save 20%)</label></div>
+<section class="grid"><article class="card plan"><h2>Basic</h2><h3 class="price" data-monthly="499"></h3><p>1 project · Basic support</p><button>Choose Basic</button></article><article class="card plan"><span class="ribbon">Popular</span><h2>Pro</h2><h3 class="price" data-monthly="999"></h3><p>10 projects · Priority support</p><button>Choose Pro</button></article><article class="card plan"><span class="ribbon">Best Value</span><h2>Business</h2><h3 class="price" data-monthly="1999"></h3><p>Unlimited projects · Team access</p><button>Choose Business</button></article></section><p id="selection" aria-live="polite"></p>
+</main>
+<footer>InternCircle • Frontend Development</footer>
+<script src="script.js"></script>
+</body>
+</html>
